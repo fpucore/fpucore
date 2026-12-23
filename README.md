@@ -46,3 +46,7 @@ China Interdependence Advocate
 ### Heads up!
 
 If you're looking for my **AfterACE** and 🫛 **EasyPEA** programs they are available over on my [GitLab](https://www.gitlab.com/fpucore).
+
+---
+
+![Cute Arch image](https://www.qanonsec.com/images/upload/2026/12/23/20261223063909-3d975ed7.png) Yes, I am _that dude_ who first introduced parallel package processing to the Arch Linux pacman framework!
