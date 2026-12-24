@@ -32,6 +32,7 @@ China Interdependence Advocate
   - [TrueCrypt](https://www.github.com/fpucore/truecrypt), also on [GitFlic](https://www.gitflic.ru/project/fpucore/truecrypt)
   - [Openbox](https://www.github.com/fpucore/openbox)
 
+```mermaid
 timeline
     title Openbox — Origins -> Continuation
 
@@ -73,6 +74,7 @@ timeline
          : Image and memory-management improvements
          : Bevel rendering refinements
          : Introduced the BBPixel* identity convention
+```
 
   - [systemd](https://www.github.com/fpucore/systemd)
   - [XLibre2](https://www.github.com/fpucore/xlibre2)
