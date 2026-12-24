@@ -38,43 +38,45 @@ China Interdependence Advocate
   - [GStreamer2](https://www.github.com/fpucore/gstreamer2)
 
 ```mermaid
+---
+title: Openbox — Origins -> Continuation
+---
 %%{init: {
   "theme": "base",
   "themeVariables": {
-    "cScale0": "#2463A6",
-    "cScaleLabel0": "#FFFFFF",
-    "cScale1": "#187A45",
-    "cScaleLabel1": "#FFFFFF",
-    "cScale2": "#30363D",
-    "cScaleLabel2": "#FFFFFF",
+    "background": "#0D1117",
+    "mainBkg": "#161B22",
     "lineColor": "#8B949E",
     "textColor": "#FFFFFF",
-    "mainBkg": "#161B22",
     "fontFamily": "Arial"
   }
 }}%%
-timeline TD
-    title Openbox — Origins -> Continuation
+flowchart TD
+    %% Styling definitions
+    classDef upstream fill:#CFE2F3,stroke:#6FA8DC,stroke-width:2px,color:#0B2545,text-align:left;
+    classDef hiatus fill:#161B22,stroke:#30363D,stroke-width:2px,stroke-dasharray:5 5,color:#8B949E,text-align:center;
+    classDef continuation fill:#12261E,stroke:#238636,stroke-width:2px,color:#E6EDF3,text-align:left;
+    classDef prerelease fill:#12261E,stroke:#3FB950,stroke-width:2px,stroke-dasharray:4 2,color:#FFFFFF,text-align:left;
 
-    2015 : July 1 — Openbox 3.6.1<br>- Last official upstream release<br>- Original development lineage
+    %% Nodes
+    v361["<b>2015: July 1 — Openbox 3.6.1</b><br/>- Last official upstream release<br/>- Original development lineage"]:::upstream
 
-    2016 : No development
-    2017 : No development
-    2018 : No development
-    2019 : No development
-    2020 : No development
-    2021 : No development
-    2022 : No development
-    2023 : No development
-    2024 : No development
-    2025 : No development
-    
-    2026 : May 24 — Openbox 3.7.2<br>- GLib 2.70+ modernization<br>- Memory-safety and const-correctness<br>- Unnamed Window bug resolved<br>- XLibre optimization<br>- Zero-warning compilation
-         : July 17 — Openbox 3.8.0<br>- Introduced Rust-supervised, Perl 6-transpiled session manager<br>- Three-tier graceful degradation pipeline<br>- Memory-safe process supervision<br>- Unified session logging<br>- Runtime and build-time toolchain detection
-         : October 25 — Openbox 3.8.1<br>- Ported upstream memory-leak fixes<br>- GLib requirement updated
-         : October 27 — Openbox 3.8.2<br>- Memory-leak fix corrections<br>- Omni-patch installer improvements
-         : December 1 — Openbox 3.8.3<br>- Introduced bb-slit integration<br>- Default slitrc installation
-         : December 24 — Openbox 3.9.0 (Pre-release)<br>- Renderer modernization<br>- Restored rectangle, elliptic and pipe-cross gradients<br>- Improved gradient interpolation<br>- 64-bit image scaling arithmetic<br>- Image and memory-management improvements<br>- Bevel rendering refinements<br>- Introduced the BBPixel* identity convention
+    gap["<b>2016–2025</b><br/>No development"]:::hiatus
+
+    v372["<b>2026: May 24 — Openbox 3.7.2</b><br/>- GLib 2.70+ modernization<br/>- Memory-safety and const-correctness<br/>- Unnamed Window bug resolved<br/>- XLibre optimization<br/>- Zero-warning compilation"]:::continuation
+
+    v380["<b>2026: July 17 — Openbox 3.8.0</b><br/>- Introduced Rust-supervised, Perl 6-transpiled session manager<br/>- Three-tier graceful degradation pipeline<br/>- Memory-safe process supervision<br/>- Unified session logging<br/>- Runtime and build-time toolchain detection"]:::continuation
+
+    v381["<b>2026: October 25 — Openbox 3.8.1</b><br/>- Ported upstream memory-leak fixes<br/>- GLib requirement updated"]:::continuation
+
+    v382["<b>2026: October 27 — Openbox 3.8.2</b><br/>- Memory-leak fix corrections<br/>- Omni-patch installer improvements"]:::continuation
+
+    v383["<b>2026: December 1 — Openbox 3.8.3</b><br/>- Introduced bb-slit integration<br/>- Default slitrc installation"]:::continuation
+
+    v390["<b>2026: December 24 — Openbox 3.9.0 (Pre-release)</b><br/>- Renderer modernization<br/>- Restored rectangle, elliptic and pipe-cross gradients<br/>- Improved gradient interpolation<br/>- 64-bit image scaling arithmetic<br/>- Image and memory-management improvements<br/>- Bevel rendering refinements<br/>- Introduced the BBPixel* identity convention"]:::prerelease
+
+    %% Connections
+    v361 -.-> gap -.-> v372 --> v380 --> v381 --> v382 --> v383 --> v390
 ```
 
 ---
