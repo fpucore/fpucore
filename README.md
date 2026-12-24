@@ -60,7 +60,7 @@ timeline TD
 
     2016-2025 : No development
 
-    2026 : May 24 — Openbox 3.7.2<br>- GLib 2.70+ modernization<br>- Memory-safety and const-correctness<br>- Unnamed Window bug resolved<br>- XLibre optimization<br>- Zero-warning compilation
+    2026 : May 24 — Openbox 3.7.2<br>&nbsp<br>- GLib 2.70+ modernization<br>- Memory-safety and const-correctness<br>- Unnamed Window bug resolved<br>- XLibre optimization<br>- Zero-warning compilation
          : July 17 — Openbox 3.8.0<br>Introduced Rust-supervised, Perl 6-transpiled session manager<br>Three-tier graceful degradation pipeline<br>Memory-safe process supervision<br>Unified session logging<br>Runtime and build-time toolchain detection
          : October 25 — Openbox 3.8.1<br>Ported upstream memory-leak fixes<br>GLib requirement updated
          : October 27 — Openbox 3.8.2<br>Memory-leak fix corrections<br>Omni-patch installer improvements
