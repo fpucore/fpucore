@@ -30,9 +30,27 @@ China Interdependence Advocate
 - 💻 Active on GitHub and GitFlic with:
   - [H Navigator](https://www.github.com/fpucore/h-navigator), also on [GitFlic](https://www.gitflic.ru/project/fpucore/h-navigator)
   - [TrueCrypt](https://www.github.com/fpucore/truecrypt), also on [GitFlic](https://www.gitflic.ru/project/fpucore/truecrypt)
-  - [Openbox](https://www.github.com/fpucore/openbox)
+  - [Openbox](https://www.github.com/fpucore/openbox) (_See timeline below for more information_)
+  - [systemd](https://www.github.com/fpucore/systemd)
+  - [XLibre2](https://www.github.com/fpucore/xlibre2)
+  - [mplayer3](https://www.github.com/fpucore/mplayer3)
+  - [FFmpeg-next](https://www.github.com/fpucore/ffmpeg-next)
+  - [GStreamer2](https://www.github.com/fpucore/gstreamer2)
 
 ```mermaid
+%%{init: {
+  "theme": "base",
+  "themeVariables": {
+    "primaryColor": "#161b22",
+    "primaryTextColor": "#ffffff",
+    "primaryBorderColor": "#e63946",
+    "lineColor": "#e63946",
+    "secondaryColor": "#21262d",
+    "tertiaryColor": "#30363d",
+    "fontFamily": "monospace"
+  }
+}}%%
+
 timeline
     title Openbox — Origins -> Continuation
 
@@ -75,12 +93,6 @@ timeline
          : Bevel rendering refinements
          : Introduced the BBPixel* identity convention
 ```
-
-  - [systemd](https://www.github.com/fpucore/systemd)
-  - [XLibre2](https://www.github.com/fpucore/xlibre2)
-  - [mplayer3](https://www.github.com/fpucore/mplayer3)
-  - [FFmpeg-next](https://www.github.com/fpucore/ffmpeg-next)
-  - [GStreamer2](https://www.github.com/fpucore/gstreamer2)
 
 ---
 
