@@ -57,44 +57,44 @@ China Interdependence Advocate
 timeline
     title Openbox — Origins -> Continuation
 
-    2015 : July 1 — Openbox 3.6.1
-         : Last official upstream release
-         : Original development lineage
+    2015 : July 1 — Openbox 3.6.1<br/>
+      Last official upstream release<br/>
+      Original development lineage
 
-    2026 : May 24 — Openbox 3.7.2 — Re-engineered fork
-         : GLib 2.70+ modernization
-         : Memory-safety and const-correctness
-         : Unnamed Window bug resolved
-         : XLibre optimization
-         : Zero-warning compilation
+    2026 : May 24 — Openbox 3.7.2<br/>
+      GLib 2.70+ modernization<br/>
+      Memory-safety and const-correctness<br/>
+      Unnamed Window bug resolved<br/>
+      XLibre optimization<br/>
+      Zero-warning compilation
 
-         : July 17 — Openbox 3.8.0
-         : Introduced Rust-supervised, Perl 6-transpiled session manager
-         : Three-tier graceful degradation pipeline
-         : Memory-safe process supervision
-         : Unified session logging
-         : Runtime and build-time toolchain detection
+         : July 17 — Openbox 3.8.0<br/>
+      Introduced Rust-supervised, Perl 6-transpiled session manager<br/>
+      Three-tier graceful degradation pipeline<br/>
+      Memory-safe process supervision<br/>
+      Unified session logging<br/>
+      Runtime and build-time toolchain detection
 
-         : October 25 — Openbox 3.8.1
-         : Ported upstream memory-leak fixes
-         : GLib requirement updated
+         : October 25 — Openbox 3.8.1<br/>
+      Ported upstream memory-leak fixes<br/>
+      GLib requirement updated
 
-         : October 27 — Openbox 3.8.2
-         : Memory-leak fix corrections
-         : Omni-patch installer improvements
+         : October 27 — Openbox 3.8.2<br/>
+      Memory-leak fix corrections<br/>
+      Omni-patch installer improvements
 
-         : December 1 — Openbox 3.8.3
-         : Introduced bb-slit integration
-         : Default slitrc installation
+         : December 1 — Openbox 3.8.3<br/>
+      Introduced bb-slit integration<br/>
+      Default slitrc installation
 
          : December 24 — Openbox 3.9.0 (Pre-release)
-         : Renderer modernization
-         : Restored rectangle, elliptic and pipe-cross gradients
-         : Improved gradient interpolation
-         : 64-bit image scaling arithmetic
-         : Image and memory-management improvements
-         : Bevel rendering refinements
-         : Introduced the BBPixel* identity convention
+      Renderer modernization<br/>
+      Restored rectangle, elliptic and pipe-cross gradients<br/>
+      Improved gradient interpolation<br/>
+      64-bit image scaling arithmetic<br/>
+      Image and memory-management improvements<br/>
+      Bevel rendering refinements<br/>
+      Introduced the BBPixel* identity convention
 ```
 
 ---
