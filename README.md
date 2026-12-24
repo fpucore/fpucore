@@ -33,7 +33,7 @@ China Interdependence Advocate
   - [Openbox](https://www.github.com/fpucore/openbox)
 
 timeline
-    title Openbox — Origins → Continuation
+    title Openbox — Origins -> Continuation
 
     2015 : July 1 — Openbox 3.6.1
          : Last official upstream release
