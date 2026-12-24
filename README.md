@@ -40,17 +40,15 @@ China Interdependence Advocate
 ```mermaid
 ---
 title: Openbox — Origins -> Continuation
+config:
+  theme: base
+  themeVariables:
+    background: "#0D1117"
+    mainBkg: "#161B22"
+    lineColor: "#8B949E"
+    textColor: "#E6EDF3"
+    fontFamily: "Arial"
 ---
-%%{init: {
-  "theme": "base",
-  "themeVariables": {
-    "background": "#0D1117",
-    "mainBkg": "#161B22",
-    "lineColor": "#8B949E",
-    "textColor": "#FFFFFF",
-    "fontFamily": "Arial"
-  }
-}}%%
 flowchart TD
     %% Styling definitions
     classDef upstream fill:#CFE2F3,stroke:#6FA8DC,stroke-width:2px,color:#0B2545,text-align:left;
