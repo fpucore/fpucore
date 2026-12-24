@@ -56,16 +56,16 @@ China Interdependence Advocate
 timeline TD
     title Openbox — Origins -> Continuation
 
-    2015 : July 1 — Openbox 3.6.1<br><br>Last official upstream release<br><br>Original development lineage
+    2015 : July 1 — Openbox 3.6.1<br>&nbsp;<br>Last official upstream release<br>&nbsp;<br>Original development lineage
 
     2016-2025 : No development
 
-    2026 : May 24 — Openbox 3.7.2<br><br>GLib 2.70+ modernization<br><br>Memory-safety and const-correctness<br><br>Unnamed Window bug resolved<br><br>XLibre optimization<br><br>Zero-warning compilation
-         : July 17 — Openbox 3.8.0<br><br>Introduced Rust-supervised, Perl 6-transpiled session manager<br><br>Three-tier graceful degradation pipeline<br><br>Memory-safe process supervision<br><br>Unified session logging<br><br>Runtime and build-time toolchain detection
-         : October 25 — Openbox 3.8.1<br><br>Ported upstream memory-leak fixes<br><br>GLib requirement updated
-         : October 27 — Openbox 3.8.2<br><br>Memory-leak fix corrections<br><br>Omni-patch installer improvements
-         : December 1 — Openbox 3.8.3<br><br>Introduced bb-slit integration<br><br>Default slitrc installation
-         : December 24 — Openbox 3.9.0 (Pre-release)<br><br>Renderer modernization<br><br>Restored rectangle, elliptic and pipe-cross gradients<br><br>Improved gradient interpolation<br><br>64-bit image scaling arithmetic<br><br>Image and memory-management improvements<br><br>Bevel rendering refinements<br><br>Introduced the BBPixel* identity convention
+    2026 : May 24 — Openbox 3.7.2<br>&nbsp;<br>GLib 2.70+ modernization<br>&nbsp;<br>Memory-safety and const-correctness<br>&nbsp;<br>Unnamed Window bug resolved<br>&nbsp;<br>XLibre optimization<br>&nbsp;<br>Zero-warning compilation
+         : July 17 — Openbox 3.8.0<br>&nbsp;<br>Introduced Rust-supervised, Perl 6-transpiled session manager<br>&nbsp;<br>Three-tier graceful degradation pipeline<br>&nbsp;<br>Memory-safe process supervision<br>&nbsp;<br>Unified session logging<br>&nbsp;<br>Runtime and build-time toolchain detection
+         : October 25 — Openbox 3.8.1<br>&nbsp;<br>Ported upstream memory-leak fixes<br>&nbsp;<br>GLib requirement updated
+         : October 27 — Openbox 3.8.2<br>&nbsp;<br>Memory-leak fix corrections<br>&nbsp;<br>Omni-patch installer improvements
+         : December 1 — Openbox 3.8.3<br>&nbsp;<br>Introduced bb-slit integration<br>&nbsp;<br>Default slitrc installation
+         : December 24 — Openbox 3.9.0 (Pre-release)<br>&nbsp;<br>Renderer modernization<br>&nbsp;<br>Restored rectangle, elliptic and pipe-cross gradients<br>&nbsp;<br>Improved gradient interpolation<br>&nbsp;<br>64-bit image scaling arithmetic<br>&nbsp;<br>Image and memory-management improvements<br>&nbsp;<br>Bevel rendering refinements<br>&nbsp;<br><br>&nbsp;<br>Introduced the BBPixel* identity convention
 ```
 
 ---
