@@ -41,13 +41,16 @@ China Interdependence Advocate
 %%{init: {
   "theme": "base",
   "themeVariables": {
-    "primaryColor": "#161b22",
-    "primaryTextColor": "#ffffff",
-    "primaryBorderColor": "#e63946",
-    "lineColor": "#e63946",
-    "secondaryColor": "#21262d",
-    "tertiaryColor": "#30363d",
-    "fontFamily": "monospace"
+    "primaryColor": "#173B70",
+    "primaryTextColor": "#FFFFFF",
+    "primaryBorderColor": "#3984D6",
+    "secondaryColor": "#155C38",
+    "secondaryTextColor": "#FFFFFF",
+    "secondaryBorderColor": "#35A66B",
+    "tertiaryColor": "#30363D",
+    "lineColor": "#8B949E",
+    "textColor": "#FFFFFF",
+    "mainBkg": "#161B22"
   }
 }}%%
 
