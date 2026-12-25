@@ -37,6 +37,7 @@ China Interdependence Advocate
   - [FFmpeg-next](https://www.github.com/fpucore/ffmpeg-next)
   - [GStreamer2](https://www.github.com/fpucore/gstreamer2)
 
+```mermaid
 ---
 title: Openbox — Origins -> Continuation
 config:
@@ -77,7 +78,7 @@ flowchart TD
 
     %% Connections
     v361 -.-> gap -.-> v372 --> v380 --> v381 --> v382 --> v383 --> v390
-
+```
 
 ---
 
