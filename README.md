@@ -45,6 +45,7 @@ config:
   flowchart:
     padding: 20
     wrappingWidth: 600
+    minNodeWidth: 600
   themeVariables:
     background: "transparent"
     mainBkg: "#161B22"
