@@ -43,6 +43,7 @@ config:
   theme: base
   flowchart:
     padding: 20
+    wrappingWidth: 600
   themeVariables:
     background: "#0D1117"
     mainBkg: "#161B22"
@@ -58,24 +59,25 @@ flowchart TD
     classDef prerelease fill:#12261E,stroke:#3FB950,stroke-width:2px,stroke-dasharray:4 2,color:#FFFFFF,text-align:left;
 
     %% Nodes
-    v361["<div style='width:500px; text-align:left'><b>2015: July 1 — Openbox 3.6.1</b><br/>- Last official upstream release<br/>- Original development lineage</div>"]:::upstream
+    v361["<b>2015: July 1 — Openbox 3.6.1</b><br/>- Last official upstream release<br/>- Original development lineage"]:::upstream
 
-    gap["<div style='width:500px; text-align:center'><b>2016–2025</b><br/>No development</div>"]:::hiatus
+    gap["<b>2016–2025</b><br/>No development"]:::hiatus
 
-    v372["<div style='width:500px; text-align:left'><b>2026: May 24 — Openbox 3.7.2</b><br/>- GLib 2.70+ modernization<br/>- Memory-safety and const-correctness<br/>- Unnamed Window bug resolved<br/>- XLibre optimization<br/>- Zero-warning compilation</div>"]:::continuation
+    v372["<b>2026: May 24 — Openbox 3.7.2</b><br/>- GLib 2.70+ modernization<br/>- Memory-safety and const-correctness<br/>- Unnamed Window bug resolved<br/>- XLibre optimization<br/>- Zero-warning compilation"]:::continuation
 
-    v380["<div style='width:500px; text-align:left'><b>2026: July 17 — Openbox 3.8.0</b><br/>- Introduced Rust-supervised, Perl 6-transpiled session manager<br/>- Three-tier graceful degradation pipeline<br/>- Memory-safe process supervision<br/>- Unified session logging<br/>- Runtime and build-time toolchain detection</div>"]:::continuation
+    v380["<b>2026: July 17 — Openbox 3.8.0</b><br/>- Introduced Rust-supervised, Perl 6-transpiled session manager<br/>- Three-tier graceful degradation pipeline<br/>- Memory-safe process supervision<br/>- Unified session logging<br/>- Runtime and build-time toolchain detection"]:::continuation
 
-    v381["<div style='width:500px; text-align:left'><b>2026: October 25 — Openbox 3.8.1</b><br/>- Ported upstream memory-leak fixes<br/>- GLib requirement updated</div>"]:::continuation
+    v381["<b>2026: October 25 — Openbox 3.8.1</b><br/>- Ported upstream memory-leak fixes<br/>- GLib requirement updated"]:::continuation
 
-    v382["<div style='width:500px; text-align:left'><b>2026: October 27 — Openbox 3.8.2</b><br/>- Memory-leak fix corrections<br/>- Omni-patch installer improvements</div>"]:::continuation
+    v382["<b>2026: October 27 — Openbox 3.8.2</b><br/>- Memory-leak fix corrections<br/>- Omni-patch installer improvements"]:::continuation
 
-    v383["<div style='width:500px; text-align:left'><b>2026: December 1 — Openbox 3.8.3</b><br/>- Introduced bb-slit integration<br/>- Default slitrc installation</div>"]:::continuation
+    v383["<b>2026: December 1 — Openbox 3.8.3</b><br/>- Introduced bb-slit integration<br/>- Default slitrc installation"]:::continuation
 
-    v390["<div style='width:500px; text-align:left'><b>2026: December 24 — Openbox 3.9.0 (Pre-release)</b><br/>- Renderer modernization<br/>- Restored rectangle, elliptic and pipe-cross gradients<br/>- Improved gradient interpolation<br/>- 64-bit image scaling arithmetic<br/>- Image and memory-management improvements<br/>- Bevel rendering refinements<br/>- Introduced the BBPixel* identity convention</div>"]:::prerelease
+    v390["<b>2026: December 24 — Openbox 3.9.0 (Pre-release)</b><br/>- Renderer modernization<br/>- Restored rectangle, elliptic and pipe-cross gradients<br/>- Improved gradient interpolation<br/>- 64-bit image scaling arithmetic<br/>- Image and memory-management improvements<br/>- Bevel rendering refinements<br/>- Introduced the BBPixel* identity convention"]:::prerelease
 
     %% Connections
     v361 -.-> gap -.-> v372 --> v380 --> v381 --> v382 --> v383 --> v390
+
 
 ---
 
