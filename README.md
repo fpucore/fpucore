@@ -43,8 +43,8 @@ title: Openbox — Origins -> Continuation
 config:
   theme: base
   flowchart:
-    padding: 20
     wrappingWidth: 600
+    padding: 20
     minNodeWidth: 600
   themeVariables:
     background: "transparent"
