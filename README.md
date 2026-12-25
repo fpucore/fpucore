@@ -46,18 +46,18 @@ config:
     padding: 20
     wrappingWidth: 600
   themeVariables:
-    background: "#0D1117"
+    background: "transparent"
     mainBkg: "#161B22"
     lineColor: "#8B949E"
-    textColor: "#E6EDF3"
-    fontFamily: "Arial"
+    textColor: "#FFFFFF"
+    fontFamily: "monospace"
 ---
 flowchart TD
     %% Styling definitions
-    classDef upstream fill:#CFE2F3,stroke:#6FA8DC,stroke-width:2px,color:#0B2545,text-align:left;
-    classDef hiatus fill:#161B22,stroke:#30363D,stroke-width:2px,stroke-dasharray:5 5,color:#8B949E,text-align:center;
-    classDef continuation fill:#12261E,stroke:#238636,stroke-width:2px,color:#E6EDF3,text-align:left;
-    classDef prerelease fill:#12261E,stroke:#3FB950,stroke-width:2px,stroke-dasharray:4 2,color:#FFFFFF,text-align:left;
+    classDef upstream fill:#CFE2F3,stroke:#6FA8DC,stroke-width:2px,color:#000000,text-align:left;
+    classDef continuation fill:#D9EAD3,stroke:#6AA84F,stroke-width:2px,color:#000000,text-align:left;
+    classDef hiatus fill:#D9D9D9,stroke:#999999,stroke-width:2px,color:#000000,text-align:left;
+    classDef prerelease fill:#FCE5CD,stroke:#E69138,stroke-width:2px,color:#000000,text-align:left;
 
     %% Nodes
     v361["<b>2015: July 1 — Openbox 3.6.1</b><br/>- Last official upstream release<br/>- Original development lineage"]:::upstream
