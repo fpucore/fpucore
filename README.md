@@ -30,7 +30,7 @@ China Interdependence Advocate
 - 💻 Active on GitHub and GitFlic with:
   - [H Navigator](https://www.github.com/fpucore/h-navigator), also on [GitFlic](https://www.gitflic.ru/project/fpucore/h-navigator)
   - [TrueCrypt](https://www.github.com/fpucore/truecrypt), also on [GitFlic](https://www.gitflic.ru/project/fpucore/truecrypt)
-  - [Openbox](https://www.github.com/fpucore/openbox) (_See timeline below for more information_)
+  - [Openbox](https://www.github.com/fpucore/openbox) (_See timeline below for lineage_)
   - [systemd](https://www.github.com/fpucore/systemd)
   - [XLibre2](https://www.github.com/fpucore/xlibre2)
   - [mplayer3](https://www.github.com/fpucore/mplayer3)
@@ -55,13 +55,16 @@ config:
 ---
 flowchart TD
     %% Styling definitions
+    classDef origins fill:#F4CCCC,stroke:#C27BA0,stroke-width:2px,color:#000000,text-align:left;
     classDef upstream fill:#CFE2F3,stroke:#6FA8DC,stroke-width:2px,color:#000000,text-align:left;
     classDef continuation fill:#D9EAD3,stroke:#6AA84F,stroke-width:2px,color:#000000,text-align:left;
     classDef hiatus fill:#D9D9D9,stroke:#999999,stroke-width:2px,color:#000000,text-align:left;
     classDef prerelease fill:#FCE5CD,stroke:#E69138,stroke-width:2px,color:#000000,text-align:left;
 
     %% Nodes
-    v361["<b>July 1, 2015</b><br/><b>Openbox 3.6.1</b><br/>- Last official upstream release<br/>- Original development lineage"]:::upstream
+    v360["<b>May 31, 2015</b><br/><b>Blackbox 0.70.1</b><br/>- Last commits made<br/>- Blackbox lineage"]:::origins
+    
+    v361["<b>July 1, 2015</b><br/><b>Openbox 3.6.1</b><br/>- Last upstream release<br/>- Original Openbox lineage"]:::upstream
 
     gap["<b>2016–2025</b><br/>No development"]:::hiatus
 
@@ -75,10 +78,10 @@ flowchart TD
 
     v383["<b>December 1, 2026</b><br/><b>Openbox 3.8.3</b><br/>- Introduced bb-slit integration<br/>- Default slitrc installation"]:::continuation
 
-    v390["<b>December 24, 2026</b><br/><b>Openbox 3.9.0 (Pre-release)</b><br/>- Renderer modernization<br/>- Restored rectangle, elliptic and pipe-cross gradients<br/>- Improved gradient interpolation<br/>- 64-bit image scaling arithmetic<br/>- Image and memory-management improvements<br/>- Bevel rendering refinements<br/>- Introduced the BBPixel* identity convention<br/>- Added native XML menu inclusion (file and command sources)<br/>- Introduced recursive menu composition and incremental menu construction<br/>- Added relative include resolution and cycle protection<br/>- Extended the menu XML schema with fragment support<br/>- Improved menu reference counting and resource ownership<br/>- Introduced the BBMenu* identity convention"]:::prerelease
+    v390["<b>December 24, 2026</b><br/><b>Openbox 3.9.0 (Pre-release)</b><br/>- Renderer modernization<br/>- Restored rectangle, elliptic and pipe-cross gradients<br/>- Improved gradient interpolation<br/>- 64-bit image scaling arithmetic<br/>- Image and memory-management improvements<br/>- Bevel rendering refinements<br/>- Introduced the BBPixel* identity convention<br/>- Added native XML menu inclusion (file and command sources)<br/>- Introduced recursive menu composition and incremental menu construction<br/>- Added relative include resolution and cycle protection<br/>- Extended the menu XML schema with fragment support<br/>- Improved menu reference counting and resource ownership<br/>- Introduced the BBMenu* identity convention<br/>- Updated man pages and documentation"]:::prerelease
 
     %% Connections
-    v361 -.-> gap -.-> v372 --> v380 --> v381 --> v382 --> v383 --> v390
+    v360 --> v361 -.-> gap -.-> v372 --> v380 --> v381 --> v382 --> v383 --> v390
 ```
 
 ---
