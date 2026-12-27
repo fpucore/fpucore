@@ -39,7 +39,7 @@ China Interdependence Advocate
 
 ```mermaid
 ---
-title: Openbox — Origins -> Continuation
+title: Blackbox / Openbox — Origins -> Continuation
 config:
   theme: base
   flowchart:
@@ -62,9 +62,9 @@ flowchart TD
     classDef prerelease fill:#FCE5CD,stroke:#E69138,stroke-width:2px,color:#000000,text-align:left;
 
     %% Nodes
-    v360["<b>May 31, 2015</b><br/><b>Blackbox 0.70.1</b><br/>- Last commits made<br/>- Blackbox lineage"]:::origins
+    v360["<b>May 31, 2015</b><br/><b>Blackbox 0.70.1 [Blackbox lineage]</b><br/>- Last commits"]:::origins
     
-    v361["<b>July 1, 2015</b><br/><b>Openbox 3.6.1</b><br/>- Last upstream release<br/>- Original Openbox lineage"]:::upstream
+    v361["<b>July 1, 2015</b><br/><b>Openbox 3.6.1 [Original Openbox lineage]</b><br/>- Last upstream release"]:::upstream
 
     gap["<b>2016–2025</b><br/>No development"]:::hiatus
 
@@ -81,7 +81,7 @@ flowchart TD
     v390["<b>December 24, 2026</b><br/><b>Openbox 3.9.0 (Pre-release)</b><br/>- Renderer modernization<br/>- Restored rectangle, elliptic and pipe-cross gradients<br/>- Improved gradient interpolation<br/>- 64-bit image scaling arithmetic<br/>- Image and memory-management improvements<br/>- Bevel rendering refinements<br/>- Introduced the BBPixel* identity convention<br/>- Added native XML menu inclusion (file and command sources)<br/>- Introduced recursive menu composition and incremental menu construction<br/>- Added relative include resolution and cycle protection<br/>- Extended the menu XML schema with fragment support<br/>- Improved menu reference counting and resource ownership<br/>- Introduced the BBMenu* identity convention<br/>- Updated man pages and documentation"]:::prerelease
 
     %% Connections
-    v360 --> v361 -.-> gap -.-> v372 --> v380 --> v381 --> v382 --> v383 --> v390
+    v360 -.-> v361 -.-> gap -.-> v372 --> v380 --> v381 --> v382 --> v383 --> v390
 ```
 
 ---
