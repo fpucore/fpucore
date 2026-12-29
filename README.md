@@ -1,3 +1,5 @@
+![Cute Arch logo](https://www.qanonsec.com/images/upload/2026/12/23/20261223064851-86ff2e81.png) Yes, I am _that dude_ who first introduced parallel package processing to the Arch Linux pacman framework!
+
 ![Profile image](https://res.cloudinary.com/dgihigbo4/image/upload/v1772409696/about-us-co-founder-main_jfaxjt.webp)
 
 # Chris McGimpsey-Jones (cipheranarchist)
@@ -36,6 +38,14 @@ China Interdependence Advocate
   - [mplayer3](https://www.github.com/fpucore/mplayer3)
   - [FFmpeg-next](https://www.github.com/fpucore/ffmpeg-next)
   - [GStreamer2](https://www.github.com/fpucore/gstreamer2)
+
+- 💬 `ping` me about...  **anything**
+
+---
+
+### Heads up!
+
+If you're looking for my **AfterACE** and 🫛 **EasyPEA** programs they are available over on my [GitLab](https://www.gitlab.com/fpucore).
 
 ```mermaid
 ---
@@ -83,17 +93,3 @@ flowchart TD
     %% Connections
     v360 -.-> v361 -.-> gap -.-> v372 --> v380 --> v381 --> v382 --> v383 --> v390
 ```
-
----
-
-- 💬 `ping` me about...  **anything**
-
----
-
-### Heads up!
-
-If you're looking for my **AfterACE** and 🫛 **EasyPEA** programs they are available over on my [GitLab](https://www.gitlab.com/fpucore).
-
----
-
-![Cute Arch logo](https://www.qanonsec.com/images/upload/2026/12/23/20261223064851-86ff2e81.png) Yes, I am _that dude_ who first introduced parallel package processing to the Arch Linux pacman framework!
